@@ -1,0 +1,33 @@
+{
+  "most_relevant_segments": [
+    {
+      "start_time": "00:28:52.340",
+      "end_time": "00:29:14.280",
+      "text": "Então o Senhor está dizendo / Quem eu tirei da tua vida / Está tirado / Eu sou o Deus / Que quero arrancar a sujeira / Mas se a pessoa tiver grudada com a sujeira / Eu vou ter que arrancar a pessoa da tua vida / E tem gente que não pode mais ter acesso ao teu coração / Acesso a tua casa / Acesso a tua história",
+      "relevance_score": 100,
+      "reasoning": "Trecho contíguo com afirmação de autoria divina, confronto e fechamento. Funciona isolado e tem gancho nos primeiros 3 segundos.",
+      "virality": {
+        "hook_score": 10,
+        "retention_score": 9,
+        "emotion_score": 9,
+        "identification_score": 9,
+        "shareability_score": 9,
+        "comment_score": 8,
+        "save_score": 9,
+        "emotional_curve_score": 9,
+        "profile_compatibility_score": 18,
+        "sermon_fidelity_score": 10,
+        "total_score": 100,
+        "classification": "S++"
+      },
+      "hook_title": "Quem Deus tirou não volta mais",
+      "cover_title": "Quem Deus tirou, está tirado",
+      "hook_type": "afirmação de autoria divina",
+      "virality_reasoning": "Tema de confronto e vigilância, com forte identificação para casais e líderes.",
+      "category": "confronto",
+      "audience": "casais"
+    }
+  ],
+  "summary": "O trecho afirma que Deus removeu pessoas da vida do ouvinte e que algumas não devem mais ter acesso ao coração, à casa e à história.",
+  "key_topics": ["confronto", "vigilância", "perdão", "guerra espiritual"]
+}

@@ -1,0 +1,18 @@
+# Arquivos de midia e transcricoes nao devem ser versionados
+*.mp4
+*.mp3
+*.srt
+*.vtt
+*.tsv
+*.json
+!examples/output-exemplo.json
+
+# Sistemas operacionais
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs e cache
+*.log
+node_modules/
+.opencode/
